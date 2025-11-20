@@ -1,0 +1,13 @@
+import os
+os.mkdir('c:/data')
+with open('c:/data/file.text','w') as file:
+    file.write('Jill is mooi, ')
+with open('c:/data/file.text','a') as file:
+    file.write('Noah is dom')
+with open('c:/data/file.text','r') as file:
+    print(file.read())
+a = os.listdir('c:/')
+print(a)
+os.rename('c:/data/file.text','c:/data/result.text
+os.remove('c:/data/result.text')
+os.rmdir('c:/data')
