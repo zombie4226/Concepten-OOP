@@ -1,0 +1,14 @@
+import os
+x = os.path.exists('data')
+print(x)
+
+path1 = ('C:/Users/MustafaBiyikli/PycharmProjects/PythonProject/data')
+print(path1)
+
+path2 = 'info.txt'
+
+path3 = os.path.join(path1,path2)
+print(path3)
+
+with open(path3,'w')as file:
+    file.write('Jill is mooi')
